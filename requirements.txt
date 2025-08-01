@@ -1,0 +1,8 @@
+mido>=1.2.10
+pretty_midi>=0.2.9
+librosa>=0.9.2
+numpy>=1.20.0
+scikit-learn>=1.0.2
+matplotlib>=3.5.1
+tqdm>=4.62.3
+soundfile>=0.10.3
